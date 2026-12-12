@@ -2,7 +2,7 @@
 
 Halo is the open-source CMS and website builder (40k+ GitHub stars) for blogs, documentation sites, portfolios, and company websites — a modern Vue console, a theme and plugin ecosystem, Markdown editing, comments, and full data export, all on your own server.
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/halo?utm_campaign=halo)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/halo-3?utm_campaign=halo)
 
 ![Halo console](assets/halo-screenshot.png)
 

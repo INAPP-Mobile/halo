@@ -1,6 +1,6 @@
 # Deploy and Host
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/halo?utm_campaign=halo)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/halo-3?utm_campaign=halo)
 
 ![Halo console](https://raw.githubusercontent.com/INAPP-Mobile/halo/main/assets/halo-screenshot.png)
 
