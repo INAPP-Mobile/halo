@@ -1,0 +1,22 @@
+{
+  "halo": {
+    "ADMIN_PASSWORD": {
+      "description": "Password for the super admin user (username: admin) at /console. Generated once; keep it safe.",
+      "value": "${{secret(16)}}"
+    },
+    "DB_HOST": {
+      "description": "PostgreSQL host. Auto-wired over the private network.",
+      "value": "${{postgres.RAILWAY_PRIVATE_DOMAIN}}"
+    },
+    "DB_PASS": {
+      "description": "PostgreSQL password. Auto-wired from the companion service.",
+      "value": "${{postgres.POSTGRES_PASSWORD}}"
+    }
+  },
+  "postgres": {
+    "POSTGRES_PASSWORD": {
+      "description": "Auto-generated PostgreSQL password for the halo user.",
+      "value": "${{secret(32)}}"
+    }
+  }
+}

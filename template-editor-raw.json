@@ -1,0 +1,6 @@
+{
+  "ADMIN_PASSWORD": {
+    "value": "${{secret(16)}}",
+    "description": "Password for the super admin user (username: admin) at /console. Generated once; keep it safe."
+  }
+}
